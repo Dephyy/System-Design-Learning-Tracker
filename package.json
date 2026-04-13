@@ -1,0 +1,12 @@
+{
+  "name": "system-design-learning-tracker",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n django,vite -c blue,magenta \"npm run dev:django\" \"npm run dev:frontend\"",
+    "dev:django": "cd backend && venv\\Scripts\\python.exe manage.py runserver 127.0.0.1:8000",
+    "dev:frontend": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
